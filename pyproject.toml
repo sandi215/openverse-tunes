@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openverse-tunes"
+version = "0.1.0"
+description = "Find and download CC-licensed music & sound effects from Openverse"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sandi Supriatna" }]
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+tunes = "tunes.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sandi215/openverse-tunes"
+Repository = "https://github.com/sandi215/openverse-tunes"
+
+[tool.setuptools]
+packages = ["tunes"]
