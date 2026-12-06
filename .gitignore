@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Downloads made while testing the tool (audio files + attribution files)
+downloads/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
