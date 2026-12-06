@@ -1,0 +1,47 @@
+Found 237 match(es) for 'lofi chill' — showing 5:
+
+[1] Lofi chill melody
+    by nowherengl
+    duration: 0:34
+    license:  cc0 1.0
+    id:       49d78ec0-2191-449e-84db-2bad01a1d050
+    source:   https://freesound.org/people/nowherengl/sounds/691948
+    file:     https://cdn.freesound.org/previews/691/691948_15066744-hq.mp3
+    credit:   "Lofi chill melody" by nowherengl is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
+[2] Lofi Chilling Dreamy Style
+    by greenflac
+    duration: 2:08
+    license:  by-nd 3.0
+    id:       8c41c9bb-a168-42d3-9f61-8f43168eece3
+    source:   https://www.jamendo.com/track/2302978
+    file:     https://prod-1.storage.jamendo.com/?trackid=2302978&format=mp32
+    credit:   "Lofi Chilling Dreamy Style" by greenflac is licensed under CC BY-ND 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nd/3.0/.
+
+[3] Lofi Jazz Organ Loop 95 BPM.wav
+    by holizna
+    duration: 0:40
+    license:  cc0 1.0
+    id:       2f5d351d-a1de-41d9-ba70-c73ba285c875
+    source:   https://freesound.org/people/holizna/sounds/629154
+    file:     https://cdn.freesound.org/previews/629/629154_12574855-hq.mp3
+    credit:   "Lofi Jazz Organ Loop 95 BPM.wav" by holizna is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
+[4] Chill Lofi Melody Loop 95 BPM.wav
+    by holizna
+    duration: 0:40
+    license:  cc0 1.0
+    id:       2ede71c8-18be-4a17-ab28-aa3bb1dac503
+    source:   https://freesound.org/people/holizna/sounds/629147
+    file:     https://cdn.freesound.org/previews/629/629147_12574855-hq.mp3
+    credit:   "Chill Lofi Melody Loop 95 BPM.wav" by holizna is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
+[5] Old Piano - Somber Chords.wav
+    by DeVern
+    duration: 0:27
+    license:  cc0 1.0
+    id:       0c352975-6c38-4db9-ab79-e16eda01e6fa
+    source:   https://freesound.org/people/DeVern/sounds/427307
+    file:     https://cdn.freesound.org/previews/427/427307_2866779-hq.mp3
+    credit:   "Old Piano - Somber Chords.wav" by DeVern is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
