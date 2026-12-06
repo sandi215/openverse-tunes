@@ -1,0 +1,29 @@
+Found 196 match(es) for 'epic orchestral' — showing 3:
+
+[1] Epic Orchestral Strings
+    by TheoJT
+    duration: 0:58
+    license:  by 4.0
+    id:       6de166bd-96bf-4c8a-9fcc-48fbaa518970
+    source:   https://freesound.org/people/TheoJT/sounds/511196
+    file:     https://cdn.freesound.org/previews/511/511196_6627602-hq.mp3
+    credit:   "Epic Orchestral Strings" by TheoJT is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+[2] Epic Orchestral Battle/Film Score
+    by Leonard.B.Blaesing
+    duration: 3:02
+    license:  by 4.0
+    id:       102ac6c6-5679-482f-b1f8-d2b5a3360959
+    source:   https://freesound.org/people/Leonard.B.Blaesing/sounds/527314
+    file:     https://cdn.freesound.org/previews/527/527314_10973700-hq.mp3
+    credit:   "Epic Orchestral Battle/Film Score" by Leonard.B.Blaesing is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+[3] Epic Orchestral Intro Music
+    by dominictreis
+    duration: 0:24
+    license:  cc0 1.0
+    id:       c9bfc269-05c1-4936-b606-2976925dca06
+    source:   https://freesound.org/people/dominictreis/sounds/725162
+    file:     https://cdn.freesound.org/previews/725/725162_5058825-hq.mp3
+    credit:   "Epic Orchestral Intro Music" by dominictreis is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
