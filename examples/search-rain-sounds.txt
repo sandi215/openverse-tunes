@@ -1,0 +1,29 @@
+Found 240 match(es) for 'rain sounds' — showing 3:
+
+[1] Rain Sound and Rainforest.mp3
+    by INNORECORDS
+    duration: 4:00
+    license:  cc0 1.0
+    id:       9df463a7-c243-4e7d-9251-20ca3b8f8cce
+    source:   https://freesound.org/people/INNORECORDS/sounds/457447
+    file:     https://cdn.freesound.org/previews/457/457447_9518146-hq.mp3
+    credit:   "Rain Sound and Rainforest.mp3" by INNORECORDS is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
+[2] Birds in Rain Sounds (Scotland).wav
+    by BurghRecords
+    duration: 3:14
+    license:  cc0 1.0
+    id:       9a965918-c3de-4c49-a9f9-ae40d5691f60
+    source:   https://freesound.org/people/BurghRecords/sounds/521360
+    file:     https://cdn.freesound.org/previews/521/521360_7241289-hq.mp3
+    credit:   "Birds in Rain Sounds (Scotland).wav" by BurghRecords is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
+[3] Rain sound, Water drops
+    by Danut05
+    duration: 37:00
+    license:  cc0 1.0
+    id:       959159a3-db42-46c5-8f5f-a7693f4e0652
+    source:   https://freesound.org/people/Danut05/sounds/628024
+    file:     https://cdn.freesound.org/previews/628/628024_13815964-hq.mp3
+    credit:   "Rain sound, Water drops" by Danut05 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+
